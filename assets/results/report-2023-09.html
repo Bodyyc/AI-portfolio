@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Monthly Customer Experience Report — 2023-09</title>
+<style>
+    :root {
+      --bg: #0f1117;
+      --card: #1a1d27;
+      --border: #2a2f3c;
+      --text: #e8eaed;
+      --muted: #9aa0a6;
+      --accent: #8ab4f8;
+      --pos: #81c995;
+      --neg: #f28b82;
+      --neu: #fdd663;
+      --mixed: #c58af9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    h1 { font-size: 1.75rem; font-weight: 600; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); margin-top: 0.35rem; font-size: 0.95rem; }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 2rem 0 0.75rem;
+      color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.55rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th { color: var(--muted); font-weight: 500; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .delta-pos { color: var(--pos); }
+    .delta-neg { color: var(--neg); }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+    .badge-pos { background: rgba(129,201,149,0.15); color: var(--pos); }
+    .badge-neg { background: rgba(242,139,130,0.15); color: var(--neg); }
+    .badge-neu { background: rgba(253,214,99,0.15); color: var(--neu); }
+    .badge-mixed { background: rgba(197,138,249,0.15); color: var(--mixed); }
+    .passage {
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-left: 3px solid var(--border);
+      padding-left: 0.75rem;
+      margin: 0.35rem 0 0.6rem;
+    }
+    .exec {
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+    }
+    .metric-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      text-align: center;
+    }
+    .metric-box .value { font-size: 1.6rem; font-weight: 600; }
+    .metric-box .label { font-size: 0.8rem; color: var(--muted); margin-top: 0.25rem; }
+    .metric-box .delta { font-size: 0.8rem; margin-top: 0.2rem; }
+  </style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Monthly Customer Experience Report</h1>
+<p class="subtitle">All Beauty · 2023-09 · Generated 2026-11-15 08:41 UTC</p>
+</header>
+<section>
+<h2>Executive Summary</h2>
+<div class="card exec">
+        In 2023-09, customers submitted <strong>29</strong> deduplicated reviews with an average rating of <strong>4.62</strong>. Low-star (1–2) reviews accounted for <strong>6.9%</strong> of the volume.  Versus the prior month, average rating rose by 0.458 points and the low-star share changed by -10.26 percentage points.  The most frequently discussed themes were Product Quality / Performance, Effectiveness / Results, Skin / Hair Feel &amp; Condition.  The theme attracting the largest share of negative comments was <em>Product Quality / Performance</em>.  Star ratings alone obscure these qualitative drivers; the aspect breakdown below makes clear what customers celebrate and what they criticize.
+      </div>
+</section>
+<section>
+<h2>Quantitative Snapshot</h2>
+<div class="metric-grid">
+<div class="metric-box">
+<div class="value">29</div>
+<div class="label">Reviews (deduplicated)</div>
+<div class="delta">-309 vs prior month</div>
+</div>
+<div class="metric-box">
+<div class="value">4.62</div>
+<div class="label">Average Rating</div>
+<div class="delta">+0.458 pts vs prior month</div>
+</div>
+<div class="metric-box">
+<div class="value">6.9%</div>
+<div class="label">1–2 Star Reviews</div>
+<div class="delta">-10.26 pp vs prior month</div>
+</div>
+</div>
+</section>
+<section>
+<h2>Theme Frequency &amp; Sentiment</h2>
+<div class="card">
+<table>
+<thead>
+<tr>
+<th>Theme</th>
+<th class="num">Mentions</th>
+<th class="num">% of Reviews</th>
+<th>Sentiment Mix</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Product Quality / Performance</td><td class="num">17</td><td class="num">58.6%</td><td><span class="badge badge-pos">positive: 14</span> <span class="badge badge-neg">negative: 2</span> <span class="badge badge-mixed">mixed: 1</span></td></tr>
+<tr><td>Effectiveness / Results</td><td class="num">12</td><td class="num">41.4%</td><td><span class="badge badge-pos">positive: 12</span></td></tr>
+<tr><td>Skin / Hair Feel &amp; Condition</td><td class="num">5</td><td class="num">17.2%</td><td><span class="badge badge-pos">positive: 4</span> <span class="badge badge-neg">negative: 1</span></td></tr>
+<tr><td>Ease of Use / Application</td><td class="num">3</td><td class="num">10.3%</td><td><span class="badge badge-pos">positive: 2</span> <span class="badge badge-neg">negative: 1</span></td></tr>
+<tr><td>Authenticity / Originality</td><td class="num">2</td><td class="num">6.9%</td><td><span class="badge badge-pos">positive: 1</span> <span class="badge badge-mixed">mixed: 1</span></td></tr>
+<tr><td>Value for Money</td><td class="num">1</td><td class="num">3.4%</td><td><span class="badge badge-pos">positive: 1</span></td></tr>
+<tr><td>Scent / Fragrance</td><td class="num">1</td><td class="num">3.4%</td><td><span class="badge badge-pos">positive: 1</span></td></tr>
+<tr><td>Packaging / Presentation</td><td class="num">1</td><td class="num">3.4%</td><td><span class="badge badge-pos">positive: 1</span></td></tr>
+<tr><td>Longevity / Durability</td><td class="num">1</td><td class="num">3.4%</td><td><span class="badge badge-pos">positive: 1</span></td></tr>
+<tr><td>Side Effects / Sensitivity</td><td class="num">1</td><td class="num">3.4%</td><td><span class="badge badge-neg">negative: 1</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<footer>
+      Report generated with the standard monthly pipeline (AGENTS.md + quantitative &amp; qualitative skills).
+      Metrics definitions are fixed for month-over-month comparability.
+      Theme inventory requires human approval before expansion.
+    </footer>
+</div>
+</body>
+</html>
